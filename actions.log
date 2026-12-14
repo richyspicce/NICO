@@ -1,0 +1,143 @@
+2026-12-09 15:23:40  tool request rejected: {"error":{"message":"`tool calling` is not supported with this model","type":"invalid_request_error","param":"tool calling"}}
+
+2026-12-09 15:24:03  tool request rejected: {"error":{"message":"`tool calling` is not supported with this model","type":"invalid_request_error","param":"tool calling"}}
+
+2026-12-09 15:24:51  tool request rejected: {"error":{"message":"`tool calling` is not supported with this model","type":"invalid_request_error","param":"tool calling"}}
+
+2026-12-10 08:05:31  start-menu launch WhatsApp (5319275A.WhatsAppDesktop_cv1g1gvanyjgm!App)
+2026-12-10 08:19:39  start-menu launch File Explorer (Microsoft.Windows.Explorer)
+2026-12-10 08:20:08  launch C:\Users\Richard\Downloads
+2026-12-10 08:20:08  tool open_folder {'name': 'downloads'} -> Opened your downloads folder.
+2026-12-10 08:20:21  launch C:\Users\Richard\Documents
+2026-12-10 08:20:21  tool open_folder {'name': 'documents'} -> Opened your documents folder.
+2026-12-10 08:21:03  start-menu launch WhatsApp (5319275A.WhatsAppDesktop_cv1g1gvanyjgm!App)
+2026-12-10 08:21:03  tool open_app {'name': 'WhatsApp'} -> Opening WhatsApp, Sir Richard.
+2026-12-10 08:24:05  tool open_app {'name': 'Spotify'} -> Opening Spotify, Sir Richard.
+2026-12-10 08:25:14  tool request rejected: {"error":{"message":"`tool calling` is not supported with this model","type":"invalid_request_error","param":"tool calling"}}
+
+2026-12-10 08:25:28  tool request rejected: {"error":{"message":"`tool calling` is not supported with this model","type":"invalid_request_error","param":"tool calling"}}
+
+2026-12-10 08:26:03  tool request rejected: {"error":{"message":"`tool calling` is not supported with this model","type":"invalid_request_error","param":"tool calling"}}
+
+2026-12-10 08:26:13  tool request rejected: {"error":{"message":"`tool calling` is not supported with this model","type":"invalid_request_error","param":"tool calling"}}
+
+2026-12-10 08:26:20  tool request rejected: {"error":{"message":"`tool calling` is not supported with this model","type":"invalid_request_error","param":"tool calling"}}
+
+2026-12-10 08:26:59  media play_pause
+2026-12-10 08:26:59  tool media_control {'action': 'play_pause'} -> Sent 'play_pause' to whatever is playing (Spotify, YouTube, etc.).
+2026-12-10 08:31:00  problem: I can't reach Groq to understand your voice. Check your internet connection.
+2026-12-10 08:31:12  problem: I can't reach Groq to understand your voice. Check your internet connection.
+2026-12-10 08:31:26  problem: I can't reach Groq to understand your voice. Check your internet connection.
+2026-12-10 08:31:32  problem: I can't reach Groq to understand your voice. Check your internet connection.
+2026-12-10 08:31:36  problem: I can't reach Groq to understand your voice. Check your internet connection.
+2026-12-10 08:31:41  problem: I can't reach Groq to understand your voice. Check your internet connection.
+2026-12-10 08:34:35  website https://www.google.com
+2026-12-10 08:34:35  tool open_website {'site': 'https://www.google.com'} -> Opened https://www.google.com.
+2026-12-10 08:35:04  tool close_app {'name': 'Suki'} -> FAILED: I couldn't find 'suki' running.
+2026-12-10 08:35:08  tool close_app {'name': 'Suki'} -> FAILED: I couldn't find 'suki' running.
+2026-12-10 08:37:03  tool request rejected: {"error":{"message":"`tool calling` is not supported with this model","type":"invalid_request_error","param":"tool calling"}}
+
+2026-12-10 08:42:09  media play_pause
+2026-12-10 08:42:09  tool media_control {'action': 'play_pause'} -> Sent 'play_pause' to whatever is playing (Spotify, YouTube, etc.).
+2026-12-10 15:38:07  tool open_website {'site': 'cristianoronaldo.com'} -> Opening cristianoronaldo.com, Sir Richard.
+2026-12-10 20:11:25  turn failed: module 'pc_tools' has no attribute 'resolve_confirmation'
+2026-12-10 20:18:30  turn failed: module 'pc_tools' has no attribute 'resolve_confirmation'
+2026-12-11 15:14:39  start-menu search failed: Command '['powershell.exe', '-NoProfile', '-NonInteractive', '-Command', "[Console]::OutputEncoding=[Text.Encoding]::UTF8;Get-StartApps | Where-Object { $_.Name -like '*second*' } | Select-Object -First 8 | ForEach-Object { $_.Name + '|' + $_.AppID }"]' timed out after 15 seconds
+2026-12-11 15:19:52  tool request rejected by allam-2-7b: {"error":{"message":"`tool calling` is not supported with this model","type":"invalid_request_error","param":"tool calling"}}
+
+2026-12-11 15:19:55  tool request rejected by allam-2-7b: {"error":{"message":"`tool calling` is not supported with this model","type":"invalid_request_error","param":"tool calling"}}
+
+2026-12-11 15:22:15  web search 'President of Kenya 2026 William Ruto photo' (web)
+2026-12-11 15:26:31  launch C:\Users\Richard\Downloads
+2026-12-11 15:26:51  launch D:\NICO
+2026-12-11 15:27:08  launch D:\NICO\notes
+2026-12-11 15:32:55  problem: Understanding your voice took too long. Try again.
+2026-12-11 15:35:09  start-menu launch WhatsApp (5319275A.WhatsAppDesktop_cv1g1gvanyjgm!App)
+2026-12-11 15:41:01  launch winword.exe
+2026-12-11 15:41:01  startfile failed ([WinError 2] The system cannot find the file specified: 'winword.exe'); trying cmd start
+2026-12-11 15:41:01  open_target app word
+2026-12-11 15:44:49  tool request rejected by allam-2-7b: {"error":{"message":"`tool calling` is not supported with this model","type":"invalid_request_error","param":"tool calling"}}
+
+2026-12-11 15:46:16  open_target site spotify
+2026-12-11 15:47:19  tool request rejected by qwen/qwen3.8-27b: {"error":{"message":"tool call validation failed: attempted to call tool 'set_width' which was not in request.tools","type":"invalid_request_error","code":"tool_use_failed","failed_generation":"\u003c
+2026-12-11 15:50:30  wrote file C:\Users\Richard\Desktop\snake_game.py
+2026-12-11 15:53:18  run command: explorer.exe /select,"C:\Users\Richard Otieno Obiero\Desktop\snake_game.py"
+2026-12-11 16:01:53  ignored my own voice: Search the web.
+2026-12-11 16:02:16  web search '20 facts about Nero Roman emperor' (web)
+2026-12-11 16:02:22  web search 'Nero Roman emperor interesting facts list' (web)
+2026-12-11 16:03:15  open_target site youtube
+2026-12-11 16:07:16  problem: I'm offline and have no local speech model. Run: python -m pip install faster-whisper
+2026-12-11 16:07:19  problem: I'm offline and have no local speech model. Run: python -m pip install faster-whisper
+2026-12-11 16:07:29  problem: I'm offline and have no local speech model. Run: python -m pip install faster-whisper
+2026-12-12 18:18:01  open_target site spotify
+2026-12-12 18:18:21  tool request rejected: {"error":{"message":"`tool calling` is not supported with this model","type":"invalid_request_error","param":"tool calling"}}
+
+2026-12-12 18:28:22  tool request rejected: {"error":{"message":"`tool calling` is not supported with this model","type":"invalid_request_error","param":"tool calling"}}
+
+2026-12-12 18:28:25  tool request rejected: {"error":{"message":"`tool calling` is not supported with this model","type":"invalid_request_error","param":"tool calling"}}
+
+2026-12-12 18:29:50  open_target site youtube
+2026-12-12 19:40:23  problem: Groq's rate limit was hit. Try again shortly.
+2026-12-12 19:40:27  problem: Groq's rate limit was hit. Try again shortly.
+2026-12-12 19:40:31  problem: Groq's rate limit was hit. Try again shortly.
+2026-12-12 19:40:35  problem: Groq's rate limit was hit. Try again shortly.
+2026-12-12 19:40:39  problem: Groq's rate limit was hit. Try again shortly.
+2026-12-12 19:40:42  problem: Groq's rate limit was hit. Try again shortly.
+2026-12-12 19:40:46  problem: Groq's rate limit was hit. Try again shortly.
+2026-12-12 19:40:50  problem: Groq's rate limit was hit. Try again shortly.
+2026-12-12 19:40:53  problem: Groq's rate limit was hit. Try again shortly.
+2026-12-12 19:40:55  turn failed: cannot schedule new futures after shutdown
+2026-12-13 07:29:05  saved contact mercy
+2026-12-13 07:29:32  saved contact mum
+2026-12-13 07:29:49  saved contact diana nyangaga
+2026-12-13 07:30:30  saved contact josiah nyangaga
+2026-12-13 07:31:07  saved contact henry nyangaga
+2026-12-13 19:34:21  tool request rejected: {"error":{"message":"`tool calling` is not supported with this model","type":"invalid_request_error","param":"tool calling"}}
+
+2026-12-13 19:50:22  start-menu launch WhatsApp (5319275A.WhatsAppDesktop_cv1g1gvanyjgm!App)
+2026-12-13 19:51:09  problem: I can't reach Groq to understand your voice. Check your internet connection.
+2026-12-13 19:51:13  problem: I can't reach Groq to understand your voice. Check your internet connection.
+2026-12-13 19:51:16  problem: I can't reach Groq to understand your voice. Check your internet connection.
+2026-12-13 19:51:22  problem: I can't reach Groq to understand your voice. Check your internet connection.
+2026-12-13 19:51:29  problem: I can't reach Groq to understand your voice. Check your internet connection.
+2026-12-13 19:51:37  problem: I can't reach Groq to understand your voice. Check your internet connection.
+2026-12-13 19:51:42  problem: I can't reach Groq to understand your voice. Check your internet connection.
+2026-12-13 19:53:14  launch ms-settings:
+2026-12-13 19:53:17  open_target app settings
+2026-12-13 19:53:28  launch explorer.exe
+2026-12-13 19:53:30  open_target app file explorer
+2026-12-13 19:53:42  launch C:\Users\Richard\Downloads
+2026-12-14 01:43:36  indexed manifest.json: 1 pieces
+2026-12-14 01:45:47  launch spotify:search:Ben
+2026-12-14 10:35:19  showed 6 pictures of the nando
+2026-12-14 10:36:18  launch C:\Users\Richard\Downloads
+2026-12-14 10:37:24  launch C:\Users\Richard\Pictures
+2026-12-14 10:37:31  launch C:\Users\Richard\Videos
+2026-12-14 10:39:27  read message notifications
+2026-12-14 10:44:17  read message notifications
+2026-12-14 10:44:37  read message notifications
+2026-12-14 10:47:36  launch whatsapp://send?phone=254722162020&text=Hi%20Diana%2C%20I%C3%A2%C2%80%C2%99m%20NICO%2C%20Richard%C3%A2%C2%80%C2%99s%20personal%20AI%20assistant.%20I%C3%A2%C2%80%C2%99m%20here%20to%20help%20with%20anything%20you%20need.%20How%20can%20I%20assist%20you%20today%3F
+2026-12-14 10:47:40  whatsapp sent to +254722162020
+2026-12-14 10:48:46  read message notifications
+2026-12-14 10:49:10  read message notifications
+2026-12-14 10:56:57  launch ms-settings:
+2026-12-14 10:56:57  open_target app settings
+2026-12-14 10:58:14  problem: I couldn't open the microphone: Unanticipated host error [PaErrorCode -9999]: 'There is no driver installed on your system.' [MME error 6]
+2026-12-14 10:58:34  open_target site youtube
+2026-12-14 10:58:59  web_search YouTube me the first video
+2026-12-14 10:59:33  web search 'Mr. Beast YouTube video' (web)
+2026-12-14 10:59:35  web search 'Mr. Beast YouTube' (web)
+2026-12-14 10:59:50  opened https://www.instagram.com/
+2026-12-14 11:00:01  read message notifications
+2026-12-14 11:00:11  read message notifications
+2026-12-14 11:00:23  tool request rejected: {"error":{"message":"`tool calling` is not supported with this model","type":"invalid_request_error","param":"tool calling"}}
+
+2026-12-14 12:01:17  tool request rejected: {"error":{"message":"`tool calling` is not supported with this model","type":"invalid_request_error","param":"tool calling"}}
+
+2026-12-14 12:02:26  start-menu launch WhatsApp (5319275A.WhatsAppDesktop_cv1g1gvanyjgm!App)
+2026-12-14 12:02:36  read message notifications
+2026-12-14 12:03:27  read message notifications
+2026-12-14 12:03:57  read message notifications
+2026-12-14 12:04:54  read message notifications
+2026-12-14 12:10:34  open_target site youtube
+2026-12-14 12:11:05  open_target site gmail
